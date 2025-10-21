@@ -1,4 +1,4 @@
-package singleton;
+package creational.abstractFactory.singleton;
 
 public class SingletonPattrn {
     static private SingletonPattrn singletonInstance;

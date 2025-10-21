@@ -1,4 +1,4 @@
-package factory;
+package creational.abstractFactory.factory;
 
 //client class(user)
 class Client{

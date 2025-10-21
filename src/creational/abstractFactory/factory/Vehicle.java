@@ -1,4 +1,4 @@
-package factory;
+package creational.abstractFactory.factory;
 
 abstract public class Vehicle {
         public abstract void printVehicle();
